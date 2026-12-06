@@ -1,1 +1,2 @@
-# .github
+# SparrowMIT
+Explore. Innovate. Inspire.
