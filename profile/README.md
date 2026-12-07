@@ -1,3 +1,7 @@
+<div align="center">
+  <img src="assets/teaser_banner_1.png"/>
+</div>
+
 ## SparrowMIT
 Explore. Innovate. Inspire.
 <!--
