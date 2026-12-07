@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/teaser_banner_1.png"/>
+  <img src="assets/teaser_banner_2.png"/>
 </div>
 
 ## SparrowMIT
