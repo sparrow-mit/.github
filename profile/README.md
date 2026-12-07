@@ -3,7 +3,11 @@
 </div>
 
 ## SparrowMIT
-Explore. Innovate. Inspire.
+### Explore. Innovate. Inspire.
+
+A student-led aerospace engineering initiative under MIT Bengaluru
+
+Let curiosity lead.
 <!--
 
 **Here are some ideas to get you started:**
